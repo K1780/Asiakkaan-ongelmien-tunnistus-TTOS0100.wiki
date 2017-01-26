@@ -36,6 +36,11 @@ Opinnäytetyö
 - Ikä 44
 - Tarina : Ohjaaja kaksi on opiskelijan opinnäytetyön arvostelija.
 
-*** 
+*** Tärkeimmät arviointiperusteet
+-Työnantajan arviointi
+-KV arviointi
+-Ohjaajien 1 ja 2 arviointi
+-Vertaisarviointi
+-Itsearviointi
 
 
