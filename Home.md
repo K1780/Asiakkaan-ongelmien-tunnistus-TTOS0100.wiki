@@ -9,6 +9,7 @@ Hyödyt
 - Ei paperisotaa
 - Säästää aikaa
 - Vaatii vähemmän resursseja
+
 Haitat
 - Kaatumisen riski
 - Tietoturva
