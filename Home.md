@@ -82,3 +82,16 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 ## Asiakaspolku
 
 ![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.png)
+
+##Tuotteen yleisiä vaatimuksia ja rajoituksia
+
+Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksinkertaisuus ja ennen kaikkea helposti opittava.
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuuhenkilö |
+|:-:|:-:|:-:|:-:|
+| GENREQ001 | Helppous | Käyttäjä-ystävällisyys | Tekijä | 
+| GENREQ002 | Turvallisuus | Tietoturva | Tekijä/Käyttäjä | 
+| GENREQ003 | Nopeus | Käyttäjä-ystävällisyys | Tekijä| 
+| GENREQ004 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
+| GENREQ005 | Helppo oppia | Läyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
+
