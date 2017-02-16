@@ -89,9 +89,9 @@ Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksin
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuuhenkilö |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Helppous | Käyttäjä-ystävällisyys | Tekijä | 
-| GENREQ002 | Turvallisuus | Tietoturva | Tekijä/Käyttäjä | 
-| GENREQ003 | Nopeus | Käyttäjä-ystävällisyys | Tekijä| 
-| GENREQ004 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
-| GENREQ005 | Helppo oppia | Läyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
+| Kayt001 | Helppous | Käyttäjä-ystävällisyys | Tekijä | 
+| Turv001 | Turvallisuus | Tietoturva | Tekijä/Käyttäjä | 
+| Kayt002 | Nopeus | Käyttäjä-ystävällisyys | Tekijä| 
+| Kayt003 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
+| Kayt004 | Helppo oppia | Käyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
 
