@@ -1,5 +1,12 @@
 Opinnäytetyö
 
+
+Johdatus
+
+Nykyään opinnäytetyön palautus ja arviointiprosessi on tuskallisen hidas ja vanhanaikainen. Tarkoituksena olisi määritellä elämää helpottava ohjelma, jonka avulla arvioija ja työntekijä säästäisivät aikaa ja resursseja, kun heillä olisi valmis ohjelma, minkä avulla yhteydenpito sujuisi nopeasti ja helposti, ilman jatkuvaa papereiden siirtoa paikasta toiseen.
+
+
+
 #Palvelukuvaus 
 
 Ohjelman avulla pystytään helposti säästämään aikaa ja vaivaa opinnäytetyön arviointi ja palauteprosessissa. Näin pystytään paremmin keskittämään opiskelijan ajankäyttö oikeisiin kohteisiin, kun opinnäytetyön tekijä saa arviota ja palautetta omasta työstään entistä nopeammin ja yksinkertaisemmin, kun nyt hän saisi lukea palautteen suoraan sitä vartavasten rakennetulla ohjelmalla.
@@ -14,6 +21,19 @@ Haitat
 - Kaatumisen riski
 - Tietoturva
 - Henkilöiden koulutus ohelman käyttöön
+
+#Vaatimusmäärittelyn tilaaja
+
+Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka ottaa työn vastaan ja arvio ionko idea toteutuskelpoinen
+
+#Vaatimusmäärittelyn toimittaja
+
+Toimittajana toimii opiskelija Jesse Luotio (K1780)
+
+
+#Asiakastarina
+
+Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisiman sujuvasti ja nopeasti.
 
 
 #Sidosryhmät
@@ -59,3 +79,6 @@ Haitat
 -Itsearviointi
 
 
+## Asiakaspolku
+
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.png)
