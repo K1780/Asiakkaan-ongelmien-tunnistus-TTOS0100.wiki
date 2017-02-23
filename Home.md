@@ -98,3 +98,38 @@ Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksin
 ## Yleiset käyttötapaukset
 
 ![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Yleiset%20k%C3%A4ytt%C3%B6tapaukset)
+
+
+| Käyttötapaus | | | 
+|:-:|:-:|:-:|
+| [Rekisteröityminen] | | |
+| [Kirjautuminen] | | |
+| [Tietojen näkyvyys] | | |
+
+## Toiminnalliset vaatimukset
+
+
+| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+|YLVA01| Sovelluksen tulee toimia yleisimmissä älypuhelin-malleissa ja kaikissa selaimissa | Tekninen | Kehittäjä | 1 |
+|YLVA02| Sovelluksen tulee kestää ruuhkaa | Totetutus |  Ylläpito | 2 |
+|YLVA03| Sovellus ei saa vuotaa tietoa kolmansille osapuolisille | Turvallisuus |  Tekninen | 3 |
+
+  * Prioriteetit: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+
+
+Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+
+Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+
+  * Työpöytäversio ?
+  * Mobiiliversio ?
+  * Kenttäversio  
+
+ohjelmiston osa-alueita/lohkoja?
+
+  * Hallintapaneeli ?
+  * Tietokanta-palvelut ?
+  * Käyttöliittymät ?
+  * Autentikointi ?
+  * Laskutus ?
