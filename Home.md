@@ -111,25 +111,21 @@ Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksin
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YLVA01| Sovelluksen tulee toimia yleisimmissä älypuhelin-malleissa ja kaikissa selaimissa | Tekninen | Kehittäjä | 1 |
-|YLVA02| Sovelluksen tulee kestää ruuhkaa | Totetutus |  Ylläpito | 2 |
-|YLVA03| Sovellus ei saa vuotaa tietoa kolmansille osapuolisille | Turvallisuus |  Tekninen | 3 |
+|YLVA01| Sovelluksen tulee toimia yleisimmissä älypuhelin-malleissa ja kaikissa selaimissa | Tekninen |Koodaaja| Kehittäjä | 1 |
+|YLVA02| Sovelluksen tulee kestää ruuhkaa | Totetutus |  Ylläpito | Ylläpitäjä  | 2 |
+|YLVA03| Sovellus ei saa vuotaa tietoa kolmansille osapuolisille | Turvallisuus |  Tekninen |Tietoturvavastaava| 3 |
 
-  * Prioriteetit: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * Prioriteetit: 1 = Tärkein asia, 2 = Hoidettava nopeasti 3 = Huomioon otettava
 
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+Mahdollisuus käyttää usealla eri laitepohjalla
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+  * Nettiversio
+  * Mobiiliversio 
+   
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
 
-ohjelmiston osa-alueita/lohkoja?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  
+ 
+ 
