@@ -97,4 +97,4 @@ Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksin
 
 ## Asiakaspolku
 
-![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.jpg)
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Yleiset%20k%C3%A4ytt%C3%B6tapausket)
