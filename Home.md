@@ -95,3 +95,6 @@ Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksin
 | Kayt003 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
 | Kayt004 | Helppo oppia | Käyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
 
+## Asiakaspolku
+
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.jpg)
