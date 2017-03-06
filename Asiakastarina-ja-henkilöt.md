@@ -55,8 +55,8 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 
 ## Tärkeimmät arviointiperusteet
--Työnantajan arviointi
--KV arviointi
--Ohjaajien 1 ja 2 arviointi
--Vertaisarviointi
--Itsearviointi
+- Työnantajan arviointi
+- KV arviointi
+- Ohjaajien 1 ja 2 arviointi
+- Vertaisarviointi
+- Itsearviointi
