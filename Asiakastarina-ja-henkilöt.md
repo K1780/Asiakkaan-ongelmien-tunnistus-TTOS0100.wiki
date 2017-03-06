@@ -1,15 +1,15 @@
 #Vaatimusmäärittelyn tilaaja
 
-Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka ottaa työn vastaan ja arvio ionko idea toteutuskelpoinen
+Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko tehty työ vaatimukset täyttävä ja toteutuskelpoinen.
 
-#Vaatimusmäärittelyn toimittaja
+# Vaatimusmäärittelyn toimittaja
 
 Toimittajana toimii opiskelija Jesse Luotio (K1780)
 
 
 #Asiakastarina
 
-Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisiman sujuvasti ja nopeasti.
+Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisimman sujuvasti ja nopeasti.
 
 
 #Sidosryhmät
@@ -28,26 +28,33 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Ikä 26
 - Tarina : Make on viimeistä rutistusta vailla valmis enginööri. Maken aine este valmistumisen ja railakkaiden valmistujaispippaloiden välissä on opinnäytetyö. 
 
-***Koulutusvastaava
+##Koulutusvastaava
 
-- Mr. Referee 
+- Karo Saharinen 
 - Ikä UNKNOWN
-- Tarina : Koulutusvastaava on insinöörin ja valmistumisen välissä seisova muuri, joka ei hyväksy ihan mitä tahansa roskaa arvokkaalle työpöydälleen. Hän on opiskelijan hellä piiskuri, jonka tarkoituksena on varmistaa, että hänen koulutuksestaan ei räkänokat riemuiten kirmaa kohti työelämän haasteita, vaan hänen kädenjälkenään suomen työelämä saa osakseen raudanlujia ammattilaisia, jotka tietävät mitä tekevät.
+- Tarina : Koulutusvastaavana toimiva Karo Saharinen on oman koulutuspuolensa vastaava ja vastaa oman alansa opiskelijoiden opinnäytetyön ideaehdotuksista. Karo toimii myös työn tilaajana ja haluaa, että opiskelijoiden tekemä työ on laadukasta ja esityskelpoista.
 
 
-*** Ohjaaja 1
+## Ohjaaja 1
 
 - Mister Kindness
 - Ikä 30
 - Tarina : Ohjaaja 1 on opiskelijan tuki ja turva opinnäytetyön tekovaiheessa. Hän ohjaa ja opastaa opiskelijaa kohti huippusuoritusta ja puristaa opiskelijasta viimeisetkin mehut, jotta opinnäytetyö olisi laatutavaraa. 
 
-*** Ohjaaja 2
+## Ohjaaja 2
 
 - Herra Pulu
 - Ikä 44
 - Tarina : Ohjaaja kaksi on opiskelijan opinnäytetyön arvostelija.
 
-*** Tärkeimmät arviointiperusteet
+## Vertaisarvioija
+
+- Opiskelija Otti
+- Ikä 24
+- Tarina : Otto on opiskelijan vertainen, eli samassa tilanteessa oleva opiskelija, joka antaa oman arvioinsa opiskelijatoverin tekemästä opinnäytetyöstä.
+
+
+## Tärkeimmät arviointiperusteet
 -Työnantajan arviointi
 -KV arviointi
 -Ohjaajien 1 ja 2 arviointi
