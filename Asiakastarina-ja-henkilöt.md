@@ -49,7 +49,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ## Vertaisarvioija
 
-- Opiskelija Otti
+- Opiskelija Otto
 - Ikä 24
 - Tarina : Otto on opiskelijan vertainen, eli samassa tilanteessa oleva opiskelija, joka antaa oman arvioinsa opiskelijatoverin tekemästä opinnäytetyöstä.
 
