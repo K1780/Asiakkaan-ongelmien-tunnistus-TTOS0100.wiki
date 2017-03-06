@@ -6,22 +6,6 @@ Johdatus
 Nykyään opinnäytetyön palautus ja arviointiprosessi on tuskallisen hidas ja vanhanaikainen. Tarkoituksena olisi määritellä elämää helpottava ohjelma, jonka avulla arvioija ja työntekijä säästäisivät aikaa ja resursseja, kun heillä olisi valmis ohjelma, minkä avulla yhteydenpito sujuisi nopeasti ja helposti, ilman jatkuvaa papereiden siirtoa paikasta toiseen.
 
 
-
-#Palvelukuvaus 
-
-Ohjelman avulla pystytään helposti säästämään aikaa ja vaivaa opinnäytetyön arviointi ja palauteprosessissa. Näin pystytään paremmin keskittämään opiskelijan ajankäyttö oikeisiin kohteisiin, kun opinnäytetyön tekijä saa arviota ja palautetta omasta työstään entistä nopeammin ja yksinkertaisemmin, kun nyt hän saisi lukea palautteen suoraan sitä vartavasten rakennetulla ohjelmalla.
-
-Hyödyt
-- Nopea
-- Ei paperisotaa
-- Säästää aikaa
-- Vaatii vähemmän resursseja
-
-Haitat
-- Kaatumisen riski
-- Tietoturva
-- Henkilöiden koulutus ohelman käyttöön
-
 #Vaatimusmäärittelyn tilaaja
 
 Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka ottaa työn vastaan ja arvio ionko idea toteutuskelpoinen
