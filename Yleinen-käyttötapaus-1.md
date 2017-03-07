@@ -27,7 +27,7 @@ Käyttäjän tulee olla kirjautuneena palveluun. Palvelu tarvitsee käyttäjält
 - 2.Arvioijat löytävät haluamansa dokumentin annettujen tunnusten perusteella.
 - 3.Tietokanta hyväksyy arvioijan tunnukset tietyille dokumenteille ja tuo ne arvioijan nähtäväksi.
 - 4.Arvioija voi lukea ONT:n ja samalla istumalla pystyy myös arvioimaan sen.
-- 5. Opiskelija näkee palautteen mitä on ONT:stään saanut.
+- 5. Ohjaaja näkee palautteen mitä opiskelija on ONT:stään saanut.
 
 ## Poikkeukset
 
@@ -35,7 +35,7 @@ Koulutusvastaavalla on tiedot jokaisen opiskelijan sovellustunnuksista, joten jo
 
 ## Lopputulos
 
-Opiskelija on palauttanut ONT:nsä sovellukseen ja arvioijat ovat sen pystyneet siellä lukemaan ja antamaan omat arvionsa. Nyt opsikelija on saanut tietää saamansa tuloksen opinnäytetyöstää ja on valmis jatkamaan eteenpäin kohti valmistumista. Vaatimuksena on, että arvioijat eivät näe toistensa arvioita, vaan ainoastaan opiskelija näkee saamansa palautteen.
+Opiskelija on palauttanut ONT:nsä sovellukseen ja arvioijat ovat sen pystyneet siellä lukemaan ja antamaan omat arvionsa.  Vaatimuksena on, että arvioijat eivät näe toistensa arvioita, vaan ainoastaan ohjaaja näkee opsikelijan saaman palautteen.
 
 ## Käyttötiheys
 
