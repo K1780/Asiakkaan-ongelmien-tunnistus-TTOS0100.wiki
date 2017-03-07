@@ -44,10 +44,6 @@ Tämä on harjoitustyön etusivu
 Nykyään opinnäytetyön palautus ja arviointiprosessi on tuskallisen hidas ja vanhanaikainen. Tarkoituksena olisi määritellä elämää helpottava ohjelma, jonka avulla arvioija ja työntekijä säästäisivät aikaa ja resursseja, kun heillä olisi valmis ohjelma, minkä avulla yhteydenpito sujuisi nopeasti ja helposti, ilman jatkuvaa papereiden siirtoa paikasta toiseen.
 
 
-## Asiakaspolku
-
-![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.png)
-
 ##Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksinkertaisuus ja ennen kaikkea helposti opittava.
