@@ -44,5 +44,5 @@ Sovellusta käytetään opiskelijan ONT:n etenemisen mukaan, joten on vaikea san
 
 ## Lähteet
 
-[](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-[](https://github.com/K1780/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md)
+[JHS](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
+[Github - käyttötapauspohja](https://github.com/K1780/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-kayttotapauskuvaus.md)
