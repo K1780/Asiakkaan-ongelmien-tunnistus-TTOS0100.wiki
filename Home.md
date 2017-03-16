@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://www.google.fi/search?q=asiakirja&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjsoZK2rtvSAhWKBywKHUyxDRMQ_AUIBigB&biw=1680&bih=944&dpr=1#tbm=isch&q=thesis&*&imgrc=WW2fxY5SvjH3yM:)
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/thesis.png)
 
 
 ### Tiedot
