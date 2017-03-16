@@ -1,13 +1,13 @@
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Asiakastarina-ja-henkil%C3%B6t)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Asiakaspolku](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
+* [Palvelu MockUp](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/MOCKUP)
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
 * [Palvelun/ohjelmiston arkkitehtuuri]()
