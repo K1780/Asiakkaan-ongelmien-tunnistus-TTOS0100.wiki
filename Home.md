@@ -4,7 +4,7 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Opinnäytetyö-palvelun vaatimusmäärittely
 
 
 ![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/thesis.png)
