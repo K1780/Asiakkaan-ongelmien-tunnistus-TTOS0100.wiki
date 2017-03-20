@@ -39,12 +39,9 @@ Tämä on harjoitustyön etusivu
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-## Johdatus
-
-Nykyään opinnäytetyön palautus ja arviointiprosessi on tuskallisen hidas ja vanhanaikainen. Tarkoituksena olisi määritellä elämää helpottava ohjelma, jonka avulla arvioija ja työntekijä säästäisivät aikaa ja resursseja, kun heillä olisi valmis ohjelma, minkä avulla yhteydenpito sujuisi nopeasti ja helposti, ilman jatkuvaa papereiden siirtoa paikasta toiseen.
 
 
-##Tuotteen yleisiä vaatimuksia ja rajoituksia
+## Tuotteen yleisiä vaatimuksia ja rajoituksia
 
 Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksinkertaisuus ja ennen kaikkea helposti opittava.
 
