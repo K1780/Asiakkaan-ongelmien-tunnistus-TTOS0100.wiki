@@ -23,9 +23,12 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Koulutusvastaava
 - Ohjaajat 1 ja 2 
 - Vertaisarvioija
+- Vihulainen 
+- Maksaja
 
 ### Opiskelija
 
+[](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/insin%C3%B6%C3%B6ri.jpg)
 - Make
 - Ikä 26
 - Tarina : Make on viimeistä rutistusta vailla valmis insinööri. Maken ainoa este valmistumiseen on opinnäytetyö, jonka palauttamiseen hän saa erinomaisen työkalun Jamkilta.
@@ -60,6 +63,12 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Kimmo Saarinen
 - Ikä 44
 - Tarina : Kimmo on vanha opiskelija, joka teki sen virheen, että hyppäsi liian aikaisin työelämään, eikä koskaan valmistunut insiööriksi ja katkerana henkilönä, hän haluaa että muutkaan eivät valmistuisi ja hänen tehtävänään on sabotoida opiskelijoiden opinnäytetöitä murtautumalla heidän tietoihinsa ja muokata niitä.
+
+## Maksaja
+
+- JAMK
+- Ikä -
+- Tarina : Jamk toimii maksajana työn toteutuksessa ja haluaa, että työ on laadukasta ja totetuskelpoista. Jamk myös hyötyy erittäin paljon, mikäli työ on käyttöönotettava, sillä Jamk hyötyy siitä siten, että opettajilla ja arvioilla on enemmän aikaa tehdä töitään, kun heidän ei tarvitse selata paperisia vesioita ja arvioida niitä, vaan he voivat lukea palautetut työt suoraan koneeltaan ja arvoida ne siinä samalla.
 
 ## Sidosryhmät ja profiilikuvaukset
 
