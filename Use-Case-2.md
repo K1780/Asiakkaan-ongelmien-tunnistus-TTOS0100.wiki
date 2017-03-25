@@ -20,10 +20,10 @@ Opiskelija on havainnut pulman opinnäytetyönsä tekovaiheessa. Opiskelija ei t
 
 ## Käyttötapauksen kuvaus
 
-- 1. Opiskelija ei tiedä miten jatkaa opinnäytetyön tekoa.
-- 2. Hän ottaa yhteyttä sovelluksen avulla ohjaaja ykköseen.
-- 3. Ohjaaja yksi saa viestin, että opiskelija on ottanut häneen yhteyttä.
-- 4. Ohjaaja yksi pystyy näin ollen auttamaan opiskelijaa eteenpäin, mikäli tapaaminen kasvotusten ei ole mahdollista.
+- 1.Opiskelija ei tiedä miten jatkaa opinnäytetyön tekoa.
+- 2.Hän ottaa yhteyttä sovelluksen avulla ohjaaja ykköseen.
+- 3.Ohjaaja yksi saa viestin, että opiskelija on ottanut häneen yhteyttä.
+- 4.Ohjaaja yksi pystyy näin ollen auttamaan opiskelijaa eteenpäin, mikäli tapaaminen kasvotusten ei ole mahdollista.
 
 
 ## Poikkeukset
