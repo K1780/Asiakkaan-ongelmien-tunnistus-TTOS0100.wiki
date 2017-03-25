@@ -12,8 +12,10 @@ Toimittajana toimii opiskelija Jesse Luotio (K1780)
 Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisimman sujuvasti ja nopeasti.
 
 
-# Sidosryhmät
-![]()
+## Sidosryhmäkuva (Stakeholder map)
+
+![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Sidosryhm%C3%A4kartta%20.jpeg)
+
 
 # Mekittävät henkilöt sidosryhmässä
 - Opiskelija
@@ -82,10 +84,6 @@ Esimerkkejä! korvaa toimeksiantoon liittyvillä henkilöillä
 | Snake Consulting Oy | | kilpailija | |
 
 
-
-## Sidosryhmäkuva (Stakeholder map)
-
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Sidosryhm%C3%A4kartta%20.jpeg)
 
 ## Asiakaspolku (Customer Journey)
 
