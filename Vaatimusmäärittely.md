@@ -33,6 +33,13 @@ Haitat
 - Tietoturva
 - Henkilöiden koulutus ohelman käyttöön
 
+# Vaatimusmäärittelyn tilaaja
+
+Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko tehty työ vaatimukset täyttävä ja toteutuskelpoinen.
+
+# Vaatimusmäärittelyn toimittaja
+
+Toimittajana toimii opiskelija Jesse Luotio (K1780)
 
 ## Asiakaspolku
 
