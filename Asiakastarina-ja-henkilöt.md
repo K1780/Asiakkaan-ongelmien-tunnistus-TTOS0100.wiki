@@ -71,15 +71,13 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ## Sidosryhmät ja profiilikuvaukset
 
-Kirjataan näkyviin kaikki sidosryhmät, jotka on tunnistettu liityvän palveluun. Vastaa kysymykseen kuka/mikä on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ? Ota selvää mitä sidosryhmiä liittyy tehtäväantoon?
 
-Esimerkkejä! korvaa toimeksiantoon liittyvillä henkilöillä
 
 * [Esimerkki persoonat eri profiileille](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-asiakasprofiilit.md)
 
 | Sidosryhmä/asiakasprofiili | Tehtävä | Muuta |
 |:-: | :-: | :-: |
-| [Asiakasprofiili-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Make Marmori , 26  | Tuleva Insinööri|
+| [Asiakasprofiili-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Make Marmori , 26  | Tuleva Insinööri, palvelun käyttäjä|
 | [Asiakasprofiili-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | KV Karo Saharinen, Koulutusvastaava, Jyväskylä | Työn vastaanottaja|
 | [Asiakasprofiili-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 1, Jyväskylä, Antaa neuvoja työn edistymisestä  | Työn arvioija | 
 | [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 2, Jyväskylä| Työn arvioija| 
@@ -90,6 +88,6 @@ Esimerkkejä! korvaa toimeksiantoon liittyvillä henkilöillä
 
 ## Asiakaspolku (Customer Journey)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+
 
 ![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Ostotapahtuma%20-%20Jarmon%20tarina.jpeg)
