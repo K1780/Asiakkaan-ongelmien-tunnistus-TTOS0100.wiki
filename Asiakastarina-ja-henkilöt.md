@@ -14,7 +14,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Sidosryhm%C3%A4kartta%20.jpeg)
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/sidosryhmat.jpg)
 
 
 # Mekittävät henkilöt sidosryhmässä
