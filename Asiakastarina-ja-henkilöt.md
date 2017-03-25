@@ -28,7 +28,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 - Make
 - Ikä 26
-- Tarina : Make on viimeistä rutistusta vailla valmis enginööri. Maken aine este valmistumisen ja railakkaiden valmistujaispippaloiden välissä on opinnäytetyö. 
+- Tarina : Make on viimeistä rutistusta vailla valmis insinööri. Maken ainoa este valmistumiseen on opinnäytetyö, jonka palauttamiseen hän saa erinomaisen työkalun Jamkilta.
 
 ## Koulutusvastaava
 
