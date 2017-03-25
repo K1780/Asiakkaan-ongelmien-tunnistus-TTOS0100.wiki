@@ -22,11 +22,11 @@ Käyttäjän tulee olla kirjautuneena palveluun. Palvelu tarvitsee käyttäjält
 
 ## Käyttötapauksen kuvaus
 
-- 1. Opiskelija lähettää dokumenttinsa sovelluksen tietokantaan.
+- 1.Opiskelija lähettää dokumenttinsa sovelluksen tietokantaan.
 - 2.Arvioijat löytävät haluamansa dokumentin annettujen tunnusten perusteella.
 - 3.Tietokanta hyväksyy arvioijan tunnukset tietyille dokumenteille ja tuo ne arvioijan nähtäväksi.
 - 4.Arvioija voi lukea ONT:n ja samalla istumalla pystyy myös arvioimaan sen.
-- 5. Ohjaaja näkee palautteen mitä opiskelija on ONT:stään saanut.
+- 5.Ohjaaja näkee palautteen mitä opiskelija on ONT:stään saanut.
 
 ## Poikkeukset
 
