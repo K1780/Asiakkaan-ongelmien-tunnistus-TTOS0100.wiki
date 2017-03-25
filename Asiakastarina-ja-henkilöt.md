@@ -59,4 +59,36 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Ikä 44
 - Tarina : Kimmo on vanha opiskelija, joka teki sen virheen, että hyppäsi liian aikaisin työelämään, eikä koskaan valmistunut insiööriksi ja katkerana henkilönä, hän haluaa että muutkaan eivät valmistuisi ja hänen tehtävänään on sabotoida opiskelijoiden opinnäytetöitä murtautumalla heidän tietoihinsa ja muokata niitä.
 
+## Sidosryhmät ja profiilikuvaukset
 
+Kirjataan näkyviin kaikki sidosryhmät, jotka on tunnistettu liityvän palveluun. Vastaa kysymykseen kuka/mikä on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ? Ota selvää mitä sidosryhmiä liittyy tehtäväantoon?
+
+Esimerkkejä! korvaa toimeksiantoon liittyvillä henkilöillä
+
+* [Esimerkki persoonat eri profiileille](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-asiakasprofiilit.md)
+
+| Sidosryhmä/asiakasprofiili | Tehtävä | Muuta |
+|:-: | :-: | :-: |
+| [Asiakasprofiili-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Jarmo Mainio, 27, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta  | (Matematiikan opettaja) |
+| [Asiakasprofiili-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Rigu Rich, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land | Ulkomaalainen |
+| [Asiakasprofiili-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Siiri Koikkalainen 99, suurmummo, Hankasalmi,  | (Sokea) | 
+| [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | John Rambu, 55, tuntematon, Helsinki, (Bad Man) | Hankala asiakas | 
+| [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Sad Frog 26 |  | Kiusantekijä | |
+|[Sidosryhmä-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |  Mungo consulting Oy | Palvelun tarjoaja |
+| [Sidosryhmä-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | RahoittajaA |  |Yrityksen osakas, Mauri Bosse, omistaa 5 % | |
+| [Sidosryhmä-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | TuotantotiimiA | yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö | |
+| SuurAsiakasA |  | NordMan Oy, yritysasiakas | |
+| Bad Man |  |Kiusantekijä | |
+| Snake Consulting Oy | | kilpailija | |
+
+
+
+## Sidosryhmäkuva (Stakeholder map)
+
+![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Sidosryhm%C3%A4kartta%20.jpeg)
+
+## Asiakaspolku (Customer Journey)
+
+Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+
+![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Ostotapahtuma%20-%20Jarmon%20tarina.jpeg)
