@@ -7,12 +7,12 @@ Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko te
 Toimittajana toimii opiskelija Jesse Luotio (K1780)
 
 
-#Asiakastarina
+#A siakastarina
 
 Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisimman sujuvasti ja nopeasti.
 
 
-#Sidosryhmät
+# Sidosryhmät
 ![](https://i.imgur.com/xqBzCrT.png)
 
 # Mekittävät henkilöt sidosryhmässä
