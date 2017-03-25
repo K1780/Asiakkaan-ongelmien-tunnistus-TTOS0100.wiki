@@ -1,4 +1,4 @@
-#Vaatimusmäärittelyn tilaaja
+# Vaatimusmäärittelyn tilaaja
 
 Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko tehty työ vaatimukset täyttävä ja toteutuskelpoinen.
 
@@ -7,7 +7,7 @@ Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko te
 Toimittajana toimii opiskelija Jesse Luotio (K1780)
 
 
-#A siakastarina
+# Asiakastarina
 
 Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisimman sujuvasti ja nopeasti.
 
@@ -28,7 +28,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Ikä 26
 - Tarina : Make on viimeistä rutistusta vailla valmis enginööri. Maken aine este valmistumisen ja railakkaiden valmistujaispippaloiden välissä on opinnäytetyö. 
 
-##Koulutusvastaava
+## Koulutusvastaava
 
 - Karo Saharinen 
 - Ikä UNKNOWN
