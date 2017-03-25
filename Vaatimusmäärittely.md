@@ -33,13 +33,17 @@ Haitat
 - Tietoturva
 - Henkilöiden koulutus ohelman käyttöön
 
-# Vaatimusmäärittelyn tilaaja
+### Vaatimusmäärittelyn tilaaja
 
 Tilaajana vaatimusmäärittelyssä on Karo Saharinen, joka määrittelee onko tehty työ vaatimukset täyttävä ja toteutuskelpoinen.
 
-# Vaatimusmäärittelyn toimittaja
+### Vaatimusmäärittelyn toimittaja
 
 Toimittajana toimii opiskelija Jesse Luotio (K1780)
+
+# Asiakastarina
+
+Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja arviointiprosessiin liittyen. Tällä hetkellä opinnäytetyön palatus ja arvionti on paperisessa muodossa ja tämä kuormittaa sekä opiskelijaa, että Karoa itseään. Karo on antanut opiskelijoille tehtäväksi suunnitella ja kehittää ohjelma, jonka avulla Karo itse, arvioijat ja opinnäytetyön tekijä saavat projektin hoidettua mahdollisimman sujuvasti ja nopeasti.
 
 ## Asiakaspolku
 
