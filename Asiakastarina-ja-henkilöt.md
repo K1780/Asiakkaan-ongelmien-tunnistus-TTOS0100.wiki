@@ -53,6 +53,11 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 - Ikä 24
 - Tarina : Otto on opiskelijan vertainen, eli samassa tilanteessa oleva opiskelija, joka antaa oman arvioinsa opiskelijatoverin tekemästä opinnäytetyöstä.
 
+## Vihulainen
+
+- Kimmo Saarinen
+- Ikä 44
+- Tarina : Kimmo on vanha opiskelija, joka teki sen virheen, että hyppäsi liian aikaisin työelämään, eikä koskaan valmistunut insiööriksi ja katkerana henkilönä, hän haluaa että muutkaan eivät valmistuisi ja hänen tehtävänään on sabotoida opiskelijoiden opinnäytetöitä murtautumalla heidän tietoihinsa ja muokata niitä.
 
 ## Tärkeimmät arviointiperusteet
 - Työnantajan arviointi
