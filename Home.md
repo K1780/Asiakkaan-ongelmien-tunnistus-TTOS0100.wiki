@@ -23,47 +23,6 @@ Tämä on harjoitustyön etusivu
 
 
 
-## Sisällysluettelo
-
-* [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
-
-
-
-## Tuotteen yleisiä vaatimuksia ja rajoituksia
-
-Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksinkertaisuus ja ennen kaikkea helposti opittava.
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuuhenkilö |
-|:-:|:-:|:-:|:-:|
-| Kayt001 | Helppous | Käyttäjä-ystävällisyys | Tekijä | 
-| Turv001 | Turvallisuus | Tietoturva | Tekijä/Käyttäjä | 
-| Kayt002 | Nopeus | Käyttäjä-ystävällisyys | Tekijä| 
-| Kayt003 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
-| Kayt004 | Helppo oppia | Käyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
-
-## Yleiset käyttötapaukset
-
-![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Yleiset%20k%C3%A4ytt%C3%B6tapaukset)
-
-
-| Käyttötapaus | | | 
-|:-:|:-:|:-:|
-| [Rekisteröityminen] | | |
-| [Kirjautuminen] | | |
-| [Tietojen näkyvyys] | | |
-
 
 
 
