@@ -72,12 +72,9 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 ## Sidosryhmät ja profiilikuvaukset
 
 
-
-* [Esimerkki persoonat eri profiileille](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/esimerkki-asiakasprofiilit.md)
-
 | Sidosryhmä/asiakasprofiili | Tehtävä | Muuta |
 |:-: | :-: | :-: |
-| [Asiakasprofiili-1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Make Marmori , 26  | Tuleva Insinööri, palvelun käyttäjä|
+| [Asiakasprofiili-1](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Asiakastarina-ja-henkil%C3%B6t#opiskelija) | Make Marmori , 26  | Tuleva Insinööri, palvelun käyttäjä|
 | [Asiakasprofiili-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | KV Karo Saharinen, Koulutusvastaava, Jyväskylä | Työn vastaanottaja|
 | [Asiakasprofiili-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 1, Jyväskylä, Antaa neuvoja työn edistymisestä  | Työn arvioija | 
 | [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 2, Jyväskylä| Työn arvioija| 
