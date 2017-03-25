@@ -87,4 +87,4 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 
 
-![](https://raw.githubusercontent.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/Ostotapahtuma%20-%20Jarmon%20tarina.jpeg)
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/palvelupolku.jpg)
