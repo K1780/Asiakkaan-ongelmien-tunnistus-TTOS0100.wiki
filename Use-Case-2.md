@@ -1,7 +1,6 @@
 ### Ongelmia opinnäytetyön tekovaiheessa.
 
 
-![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/usercase2.jpg)
 
 ### Laatija Jesse Luotio
 
