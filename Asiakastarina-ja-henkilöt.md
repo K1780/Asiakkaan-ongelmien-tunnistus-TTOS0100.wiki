@@ -83,9 +83,9 @@ Esimerkkejä! korvaa toimeksiantoon liittyvillä henkilöillä
 | [Asiakasprofiili-2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | KV Karo Saharinen, Koulutusvastaava, Jyväskylä | Työn vastaanottaja|
 | [Asiakasprofiili-3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 1, Jyväskylä, Antaa neuvoja työn edistymisestä  | Työn arvioija | 
 | [Asiakasprofiili-4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) | Ohjaaja 2, Jyväskylä| Työn arvioija| 
-| [Asiakasprofiili-5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Vertaisarvioija, Jyväskylä |  | Työn arvioija | |
-| [Asiakasprofiili-6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Vihulainen, Turku, Ikä 44 |  | Suurin tavoite = töiden sabotaasi | |
-| [Asiakasprofiili-7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Jamk, Jyväskylä |  | Maksaja | |
+| [Asiakasprofiili-5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Vertaisarvioija, Jyväskylä |   Työn arvioija | 
+| [Asiakasprofiili-6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Vihulainen, Turku, Ikä 44 |   Suurin tavoite = töiden sabotaasi  |
+| [Asiakasprofiili-7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-asiakasprofiili.md) |Jamk, Jyväskylä   | Maksaja  |
 
 
 ## Asiakaspolku (Customer Journey)
