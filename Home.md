@@ -12,8 +12,8 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* Nimimerkki K1780
+* Versionumero 1.0.0
 * [Linkki vaatimusmäärittelyyn](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 
