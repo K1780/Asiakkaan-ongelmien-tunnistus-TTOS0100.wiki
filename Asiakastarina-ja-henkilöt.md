@@ -28,7 +28,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ### Opiskelija
 
-[](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/insin%C3%B6%C3%B6ri.jpg)
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/insin%C3%B6%C3%B6ri.jpg)
 - Make
 - Ikä 26
 - Tarina : Make on viimeistä rutistusta vailla valmis insinööri. Maken ainoa este valmistumiseen on opinnäytetyö, jonka palauttamiseen hän saa erinomaisen työkalun Jamkilta.
