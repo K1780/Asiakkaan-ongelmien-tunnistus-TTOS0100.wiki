@@ -1,22 +1,21 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Tiedoston palauttaminen
 
 * Ominaisuuden vastuuhenkilö: Jesse Luotio
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Käyttäjä voi kirjauduttuaan sisään valita ne henkilöt joille tiedosto palautetaan. Sivulla on drag and drop ikkuna tai periteinen linkki, joiden avulla käyttäjä voi valita haluamansa tiedoston
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Tärkeimpänä ominaisuutena on tiedoston vaivaton lataaminen sivulle ja haluttujen henkiöiden valitseminen, kelle ohjelma lähetetään.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+* [Use Case 1](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/User-Case-1)
 * [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
-### Mahdolliset käyttäjätarinat (User Storys)
+### Käyttäjätarina
 
 * _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
 * _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
