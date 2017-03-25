@@ -13,7 +13,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 
 # Sidosryhmät
-![](https://i.imgur.com/xqBzCrT.png)
+![]()
 
 # Mekittävät henkilöt sidosryhmässä
 - Opiskelija
