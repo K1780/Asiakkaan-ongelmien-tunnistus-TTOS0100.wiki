@@ -111,3 +111,7 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 ## Palvelun MOCKUP prototyyppi
 
 [Linkki MOCKUP versioon](https://www.fluidui.com/editor/live/preview/p_W2EaI54gE0X1UU1GJqezXlTHFPpKBOqN.1489010865401)
+
+## Touchpoint 
+
+![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/touchpoint.jpg)
