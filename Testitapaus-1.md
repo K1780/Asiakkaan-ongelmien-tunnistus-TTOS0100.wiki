@@ -15,7 +15,7 @@ Pyritään selvittämään, kuinka hyvin palvelu kestää suuria määriä käyt
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  * Vaatimus: [TOVA02](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#TOVA02) Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [UC12345]()
   * Ominaisuus: [XXXXX]()
 
