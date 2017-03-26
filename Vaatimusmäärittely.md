@@ -68,15 +68,15 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 
 | ID | Vaatimuksen uvaus | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|TOVA01| Palvelun tulee sisältää ominausuus, jolla voidaan lähettää viestejä sähköpostilla ja tekstiviestillä | 
-|TOVA02| Palvelun tulee kestää ruuhkaa | 
-|TOVA03| Palvelu ei saa vuotaa tietoa kolmansille osapuolisille | 
-|TOVA04| Mahdollisuus poistaa opinnäytetyö | 
-|TOVA05| Palvelun tulee toimia ASIO tunnuksilla |
-|TOVA06| Palvelussa pitää olla helppo siirtyä ikkunasta toiseen |
-|TOVA07| Palvelun tulee tukea useita kieliä (englanti, suomi, ruotsi) |
-|TOVA08| Palvelun tulee ajoittain tallentaa käyttäjän tekemiä muutoksia |
-|TOVA09| Palvelun tulee tukea yleisimpiä tiedostomuotoja |
-|TOVA10| Palvelun tulee tukea online-dokumentteja, eli ei turhia latauksia |
+|:-----:|:-----:|
+|TOVA01 | Palvelun tulee sisältää ominausuus, jolla voidaan lähettää viestejä sähköpostilla ja tekstiviestillä | 
+|TOVA02 | Palvelun tulee kestää ruuhkaa | 
+|TOVA03 | Palvelu ei saa vuotaa tietoa kolmansille osapuolisille | 
+|TOVA04 | Mahdollisuus poistaa opinnäytetyö | 
+|TOVA05 | Palvelun tulee toimia ASIO tunnuksilla |
+|TOVA06 | Palvelussa pitää olla helppo siirtyä ikkunasta toiseen |
+|TOVA07 | Palvelun tulee tukea useita kieliä (englanti, suomi, ruotsi) |
+|TOVA08 | Palvelun tulee ajoittain tallentaa käyttäjän tekemiä muutoksia |
+|TOVA09 | Palvelun tulee tukea yleisimpiä tiedostomuotoja |
+|TOVA10 | Palvelun tulee tukea online-dokumentteja, eli ei turhia latauksia |
 
