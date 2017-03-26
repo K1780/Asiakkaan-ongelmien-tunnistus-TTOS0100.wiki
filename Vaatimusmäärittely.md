@@ -51,9 +51,9 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-1.Palvelun käyttö on turvallista
-2.Ladatut tiedostot/arvostelut säilyvät järjestelmässä.
-3.Palveun käyttö on mahdollista ASIO tunnuksia käyttäen.
+1. Palvelun käyttö on turvallista
+2. Ladatut tiedostot/arvostelut säilyvät järjestelmässä.
+3. Palveun käyttö on mahdollista ASIO tunnuksia käyttäen.
 
 ## Yleiset käyttötapaukset
 
