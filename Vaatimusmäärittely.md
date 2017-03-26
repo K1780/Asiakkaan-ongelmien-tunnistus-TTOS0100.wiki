@@ -64,14 +64,14 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 | [Kirjautuminen](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-case-3) | | |
 | [Ongelmia opinnäytetyössä](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-2) | | |
 
-## Toiminnalliset vaatimukset
+## Toiminnalliset vaatimukset (Functional Requirements)
 
 
-| ID | Vaatimuksen uvaus | 
+| ID | Vaatimuksen kuvaus | 
 |:-----:|:-----:|
 |TOVA01 | Palvelun tulee sisältää ominausuus, jolla voidaan lähettää viestejä sähköpostilla ja tekstiviestillä | 
 |TOVA02 | Palvelun tulee kestää ruuhkaa | 
-|TOVA03 | Palvelu ei saa vuotaa tietoa kolmansille osapuolisille | 
+|TOVA03 | Palvelun tulee löytyä yleisimmällä hakukoneilla | 
 |TOVA04 | Mahdollisuus poistaa opinnäytetyö | 
 |TOVA05 | Palvelun tulee toimia ASIO tunnuksilla |
 |TOVA06 | Palvelussa pitää olla helppo siirtyä ikkunasta toiseen |
@@ -80,3 +80,34 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 |TOVA09 | Palvelun tulee tukea yleisimpiä tiedostomuotoja |
 |TOVA10 | Palvelun tulee tukea online-dokumentteja, eli ei turhia latauksia |
 
+
+## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
+| ID | Vaatimuksen kuvaus |
+|:----:|:----:|
+|ETOVA01 | Palvelu ei ole hetken aikaa viikottain käytössä päivityksien johdosta |
+|ETOVA02 | Helposti laajennettava pilvitietokanta | 
+|ETOVA03 | Mahdollisus littää ulkoisia tietokantoja |
+|ETOVA04 | Tulee kestää ruuhkaa |
+|ETOVA05 | Sovelluksen tulee ilmoittaa henkilökohtaisista muutoksista sähköpostilla |
+
+## Suorituskyky 
+
+| ID | Vaatimuksen kuvaus |
+|:----:|:----:|
+|SUOR01 | Palvelun tulee kestää suuria käyttjämääriä samanaikaisesti |
+|SUOR02 | Palvelu tallentaa tietoja omaan tietokantaansa välttääksen ASION ylikuormittamsen | 
+
+## Tietoturva 
+
+| ID | Vaatimuksen kuvaus |
+|:----:|:----:|
+|TIET01 | Tietoja ei luovuteta kolmansille osapuolille |
+|TIET02 | HTTPS yhteys |
+|TIET03 | Salatut tietokannat |
+|TIET04 | Kaksivaiheinen todennus | 
+|TIET05 | Unohtunut salasana saadaan sähköpostiin | 
+
+## Palvelun MOCKUP prototyyppi
+
+[Linkki MOCKUP versioon](https://www.fluidui.com/editor/live/preview/p_W2EaI54gE0X1UU1GJqezXlTHFPpKBOqN.1489010865401)
