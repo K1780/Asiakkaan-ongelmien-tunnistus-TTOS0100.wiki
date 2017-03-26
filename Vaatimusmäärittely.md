@@ -63,17 +63,11 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 | Kayt002 | [Ongelmia opinnäytetyön teossa](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-2) | 
 | Kayt003 | [Kirjautuminen](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-case-3) | 
 
-
-## Yleiset käyttötapaukset
-
-![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Yleiset%20k%C3%A4ytt%C3%B6tapaukset)
-
-
-| Käyttötapaus | | | 
+| Käyttötapaukset | | | 
 |:-:|:-:|:-:|
-| [Rekisteröityminen] | | |
-| [Kirjautuminen] | | |
-| [Tietojen näkyvyys] | | |
+| [Opinnäytetyön palautus](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-1) | | |
+| [Kirjautuminen](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-case-3) | | |
+| [Ongelmia opinnäytetyössä] (https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-2)| | |
 
 ## Toiminnalliset vaatimukset
 
