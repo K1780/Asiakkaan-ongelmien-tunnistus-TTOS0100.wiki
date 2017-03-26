@@ -49,17 +49,20 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 
 ![](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/blob/master/Untitled%20Diagram.png)
 
-##Tuotteen yleisiä vaatimuksia ja rajoituksia
+## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Tuotteen yleisiä määrityksiä on helppo käyttö, turvallisuus, nopeus, yksinkertaisuus ja ennen kaikkea helposti opittava.
+1.Palvelun käyttö on turvallista
+2.Ladatut tiedostot/arvostelut säilyvät järjestelmässä.
+3.Palveun käyttö on mahdollista ASIO tunnuksia käyttäen.
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuuhenkilö |
-|:-:|:-:|:-:|:-:|
-| Kayt001 | Helppous | Käyttäjä-ystävällisyys | Tekijä | 
-| Turv001 | Turvallisuus | Tietoturva | Tekijä/Käyttäjä | 
-| Kayt002 | Nopeus | Käyttäjä-ystävällisyys | Tekijä| 
-| Kayt003 | Yksinkertaisuus | Käyttäjä-ystävällisyys | Tekijä | 
-| Kayt004 | Helppo oppia | Käyttäjä-ystävällisyys | Tekijä/Käyttäjä | 
+## Yleiset käyttötapaukset
+
+| Käyttötapaukset |
+
+| Kayt001 | [Opinnäytetyön palautus](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-1)  |
+| Kayt002 | [Ongelmia opinnäytetyön teossa](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-2) | 
+| Kayt003 | [Kirjautuminen](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-case-3) | 
+
 
 ## Yleiset käyttötapaukset
 
