@@ -58,8 +58,8 @@ Karo Saharinen on törmännyt ongelmaan liittyen opinnäytetyön palautus- ja ar
 ## Yleiset käyttötapaukset
 
 
-| Käyttötapaukset | | | 
-|:-:|:-:|:-:|
+| Käyttötapaukset | 
+|:-:|
 | [Opinnäytetyön palautus](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-1) | | |
 | [Kirjautuminen](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-case-3) | | |
 | [Ongelmia opinnäytetyössä](https://github.com/K1780/Asiakkaan-ongelmien-tunnistus-TTOS0100/wiki/Use-Case-2) | | |
